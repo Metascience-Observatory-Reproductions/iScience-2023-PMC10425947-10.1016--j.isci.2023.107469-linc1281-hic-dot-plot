@@ -13,6 +13,10 @@ Weibo Hou, Ming Zong, Qi Zhao, Xu Yang, Jiaming Zhang, Shuanghui Liu, Xuanwen Li
 "Network characterization linc1393 in the maintenance of pluripotency provides the principles for lncRNA targets prediction". *iScience* 26(8), 107469 (2023).
 DOI: [10.1016/j.isci.2023.107469](https://doi.org/10.1016/j.isci.2023.107469). Europe PMC: [PMC10425947](https://europepmc.org/article/PMC/PMC10425947).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Figure 6 validates the LncTargeter prediction tool on the lncRNA linc1281. Panel D is a dot plot (page 10 of the article PDF), y axis "Log10(interaction frequency)", with two groups of 339 dots, labelled on the figure's x axis "predicted binding sites with corresponding genes" and "predicted binding sites with random genes" (text in the graphic, not in the article XML), each with a red mean +/- SD mark. The paper's statements:
@@ -159,7 +163,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Acknowledgments). "This work was supported by the 10.13039/501100017577 Basic Public Welfare Research Program of Zhejiang Province (LY22C120001)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
