@@ -1,0 +1,2 @@
+numpy
+# extract_dots.py (optional, regenerates the CSV from sources/article.pdf) also needs: pymupdf
