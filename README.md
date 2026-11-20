@@ -64,6 +64,22 @@ Axis units; "drawn" is the dot position read from the PDF, "generated" the draw 
 <tr><td>339</td><td>1.2474</td><td>1.2475</td><td>1.8698</td><td>1.8697</td></tr>
 </table>
 
+## Figure overlays
+
+Red ring: a published dot that the generator reproduces. Black `+` (white edge): the generated value, at the dot's own horizontal position and the generated value's vertical position; where the match holds it sits in the centre of its ring. Grey ring: an extracted dot that is not reproduced (none here). The close-ups show the middle of each group (`python make_overlays.py`).
+
+![Figure 6D: 678 of 678 points reproduced](overlays/figure_6_overlay.png)
+
+Figure 6D of Hou et al. 2023 (CC BY-NC-ND 4.0), with markers added.
+
+![Figure 6D, corresponding genes, close-up: 339 of 339 points reproduced](overlays/figure_6_zoom_corresponding_genes.png)
+
+Figure 6D of Hou et al. 2023 (CC BY-NC-ND 4.0), with markers added.
+
+![Figure 6D, random genes, close-up: 339 of 339 points reproduced](overlays/figure_6_zoom_random_genes.png)
+
+Figure 6D of Hou et al. 2023 (CC BY-NC-ND 4.0), with markers added.
+
 ## Supporting observations (`python checks.py`)
 
 1. The six y-axis ticks fit a straight line to within 0.0013 pt, so one conversion (358.2295 - 20.6364 x value, in pt) serves the whole axis.
@@ -149,6 +165,7 @@ cover the rest of the reproduction.
 | `replay.R` | the same recipe in base R |
 | `checks.py` | consistency checks (no generator needed) |
 | `compare.csv` | drawn, generated and difference for every dot |
+| `make_overlays.py`, `overlays/` | draws the markers on Figure 6D of `sources/article.pdf` (needs PyMuPDF and matplotlib); reads `PMC10425947-fig6D-dot-positions.csv` (each dot's x and y position on page 10, written by `extract_dot_x.py`) |
 | `requirements.txt`, `.gitignore` | `numpy`; `sources/` is not committed |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.R`, and the `compare.csv` they write |
 
@@ -158,6 +175,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
+python make_overlays.py
 Rscript replay.R
 cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
